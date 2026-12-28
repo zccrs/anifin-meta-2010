@@ -1,0 +1,4 @@
+[submodule "media"]
+	path = media
+	url = ../anifin-media-2010.git
+	update = none
